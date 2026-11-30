@@ -2,7 +2,7 @@ import SwiftUI
 import WebKit
 
 struct WebViewScreen: UIViewRepresentable {
-    private let url = URL(string: "https://tola-api.com")!
+    private let url = URL(string: "https://sideswipe-cars--1vsis2ge.preview.emergentagent.com/")!
 
     func makeUIView(context: Context) -> WKWebView {
         let configuration = WKWebViewConfiguration()
